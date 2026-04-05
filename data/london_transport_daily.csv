@@ -1,0 +1,4 @@
+station_id,line_name,journey_count,report_date
+ST001,Central,12500,2026-04-02
+ST002,Victoria,9800,2026-04-02
+ST003,Jubilee,14320,2026-04-02

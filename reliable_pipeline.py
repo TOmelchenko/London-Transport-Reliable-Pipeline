@@ -33,8 +33,8 @@ def main() -> None:
     checked_file = check_input_file(INPUT_FILE)
     logging.info("Pipeline can continue with the file: %s", checked_file)
     
-    if __name__ =="__main__":
-        main()
+if __name__ =="__main__":
+    main()
 
 
 
